@@ -120,7 +120,7 @@ models/word2vec.model
 ### 3️⃣ Run Matching
 
 ```bash id="match01"
-python app/app.py
+streamlit run app/app.py
 ```
 
 ---
