@@ -1,0 +1,710 @@
+
+
+About the job
+Are you interested in working on robust methods for statistical learning theory with potential applications within medicine, with the support of competent and friendly colleagues in an international environment? Are you looking for an employer that invests in sustainable employeeship and offers safe, favourable working conditions? We welcome you to apply for a PhD position at Uppsala University. 
+
+
+The Department of Information Technology holds a leading position in both research and education at all levels. We are currently Uppsala University's third largest department, having around 350 employees, including 120 teachers and 120 PhD students. Approximately 5,000 undergraduate students take one or more courses at the department each year. You can find more information about us on the Department of Information Technology website.
+
+
+At the Division of Systems and Control, we develop both theory and concrete tools to design systems that learn, reason, and act in the real world based on a seamless combination of data, mathematical models, and algorithms. Our research integrates expertise from control theory, machine learning, optimization, and network science, spanning diverse application domains such as energy systems, biomedical systems, neuroscience, and safety and security. The Division of Systems and Control enjoys a wide network of strong international collaborators all around the world, for example at the University of Cambridge, University of Oxford, Imperial College, University of British Columbia, University of Sydney, University of Newcastle and Aalto University. We strive for all PhD students to get a solid international experience during their PhD.
+
+
+Project description
+
+
+In this project, the selected candidate will join us in conducting research in statistical learning, developing data-driven methods to learn models of large-scale signals and systems from data. There will be a strong focus on developing robust methods with mathematical guarantees, focusing on statistical and optimization properties with potential applications to cardiology and medicine. The exact details of the research project are decided in a dialogue between the doctoral student and the supervisor. The student will be part of the WASP graduate school.
+
+
+The graduate school within WASP is dedicated to provide the skills needed to analyze, develop, and contribute to the interdisciplinary area of artificial intelligence, autonomous systems and software. Through an ambitious program with research visits, partner universities, and visiting lecturers, the graduate school actively supports forming a strong multi-disciplinary and international professional network between PhD-students, researchers and industry. Read more: https://wasp-sweden.org/graduate-school/
+
+
+Wallenberg AI, Autonomous Systems and Software Program (WASP) is Sweden’s largest individual research program ever, a major national initiative for strategically motivated basic research, education and faculty recruitment. The program addresses research on artificial intelligence and autonomous systems acting in collaboration with humans, adapting to their environment through sensors, information and knowledge, and forming intelligent systems-of-systems. The vision of WASP is excellent research and competence in artificial intelligence, autonomous systems and software for the benefit of Swedish society and industry. Read more: https://wasp-sweden.org/
+
+
+Duties 
+
+
+The doctoral student will devote their time mainly to graduate education. The rest of the duties may involve teaching at the department, including some administration, to at most 20%.
+
+
+Requirements 
+
+
+To meet the entry requirements for doctoral studies, you must:
+hold a Master’s (second-cycle) degree in engineering physics, electrical engineering, data analysis, computer science, applied mathematics or in a similar field, or
+have completed at least 240 credits in higher education, with at least 60 credits at Master’s level including an independent project worth at least 15 credits, or
+have acquired substantially equivalent knowledge in some other way.
+The University may permit an exemption from the general entry requirements for an individual applicant, if there are special grounds (Chapter 7, § 39 of the Higher Education Ordinance). For special entry requirements, please see the subject’s general study plan.
+
+
+We are looking for candidates with:
+An interest in developing mathematical methods and machine learning models
+good communication skills with sufficient proficiency in oral and written English,
+an excellent academic track record
+proficiency in programming (preferably in Python),
+personal characteristics, such as a high level of creativity, thoroughness, and/or a structured approach to problem-solving are essential
+Additional qualifications 
+
+
+Experience and courses in one or more subjects are valued: statistical machine learning, optimization, deep learning and signal processing.
+
+
+Rules governing PhD students are set out in the Higher Education Ordinance chapter 5, §§ 1-7 and in Uppsala University's rules and guidelines.
+
+
+Application
+
+
+The application must include:
+a statement (at most 2 pages) of the applicant’s motivation for applying for this position, including a self-assessment on why you would be the right candidate for this position;
+a CV;
+degrees and transcript of records with grades (translated to English or Swedish);
+the Master’s thesis (or a draft thereof, and/or some other self-produced technical or scientific text), publications, and other relevant documents;
+references with contact information (names, emails and telephone number) and up to two letters of recommendation.
+All applicants should state the earliest possible starting date of employment.
+
+
+
+About the job
+The opportunity
+
+The HVDC System Design department is now searching for a highly motivated Simulation Model Engineer to join the team. As a Simulation model Engineer, you will have the chance to dive into the fascinating world of simulation, working on real-life applications that have a significant impact on the global transition to renewable energy resources through HVDC transmission connections. Joining our team means working alongside a group of highly skilled and passionate professionals from across the globe.
+
+How You’ll Make An Impact
+
+Develop simulation models in different tools used for power system studies.
+Develop tools to allow virtual representation of real-time control and protection system. 
+Produce technical documentation and reports. 
+Collaborate with cross-functional teams to understand different requirements and design solutions. 
+Engage with customers throughout the process, from specification to final acceptance.
+Stay up to date with industry trends and best practices related to simulation models and tools. 
+
+Your Background
+
+Master's or bachelor’s degree in electrical engineering, or a related field. 
+At least 5+ years experience with control/signal theory, dynamic modelling, or power system tools (for example PSCAD, PSSE, PowerFactory, PSLF, EMTP-RV, Hypersim, Dymola, PSS® NETOMAC, etc.) is required. 
+Knowledge and/or interest in programming (C++, C#, Fortran, Python, MATLAB, Modelica). 
+Excellent communication and collaboration skills. 
+Ability to work and solve problems independently and take own initiatives. 
+Fluency in English is required, as you will be part of a company that operates on a global scale.
+
+What We Offer
+
+Collective agreement 
+Flexible working time 
+Health care and wellness allowance 
+Fantastic career possibilities within Hitachi Energy both within Sweden and globally 
+Mentor to support you throughout onboard phase 
+Various trainings and education supporting employee development 
+Diversified company with over 70+ nationalities working in Sweden 
+Supplementary compensation for parental leave 
+Employee Benefit Portal with thousands of discounts and perks 
+
+
+
+About the job
+Jönköping University and School of Engineering invites applications for a Lecturer in Computer Science with a focus on data science and machine learning. 
+
+This position offers opportunities for pedagogical and professional development and involves collaboration with colleagues, students, and external partners. Since teaching is a central part of this role, we are seeking a candidate who genuinely enjoys teaching and mentoring students, and who wishes to combine high-quality education with applied academic work in a collaborative environment.
+
+About The Position
+
+As a lecturer you will teach at undergraduate and master’s levels, primarily in data science, machine learning, and AI programming in Python, including lecturing, supervision of student projects, course development and examination.
+
+Scholarly activities may include applied and methodological work in areas such as manufacturing, sports analytics, or other data-rich domains, contributing to trustworthy and practically relevant AI systems.
+
+The lecturer is expected to contribute to scholarly activities through participation in collaborative projects and engagement with external partners, and to be active in the Department of Computing and Jönköping AI Lab.
+
+The lecturer is expected to contribute to a constructive academic environment and the continuous development of education.
+
+Qulification
+
+Master’s degree in Computer Science, Artificial Intelligence, Data Science, or a related field.
+Applicants with degrees in related disciplines (e.g., physics, mathematics, engineering) are encouraged to apply, provided they demonstrate relevant experience in data science or machine learning.
+Strong pedagogical skills, or the potential to develop them, with a student-centered approach.
+Documented experience in data science, machine learning, or related fields (academia and/or industry)
+Experience with applied machine learning and data analysis
+Strong programming skills, preferably in Python, and experience with modern ML frameworks
+Excellent communication skills in English, both written and oral.
+A completed PhD in a relevant area is considered a strong merit.
+Experience in research collaboration, proposal development, and engagement with external partners (e.g., industry or public sector) is a merit.
+
+Jönköping University and School of Engineering offers attractive employment benefits and plenty of opportunities for professional developmen. More about us as a wokplace will be found here: https://ju.se/en/about-us/work-at-jonkoping-university/ju-as-a-workplace.html
+
+Application
+
+Please submit your application no later than April 30, 2026, including:
+
+A letter of intent
+CV, including supporting documentation of relevant merits
+Attested documents on relevant background (academic transcripts, degree diplomas, evidence of prior teaching and/or industry experience).
+Pedagogical portfolio
+
+The School of Engineering is one of four schools within Jönköping University. We offer attractive technical education at undergraduate and graduate levels and conduct advanced research in several technological areas. The School of Engineering is able to award doctorates in the area of industrial product realization. We collaborate with the surrounding society to develop new technology and spread knowledge to strengthen the competitiveness of companies. We have been awarded the accreditation "Engaged University" by the international organization ACEEU (Accreditation Council for Entrepreneurial and Engaged Universities) and in three categories received the highest rating "Excellent". Working with us, you are close to colleagues in an international environment with great opportunities to influence and develop.
+
+Jönköping University is a modern institution, characterised by internationalisation and an entrepreneurial spirit. We attract highly qualified, inventive and enterprising people from all around the world. We develop new knowledge and share our expertise through solid collaborations with industry and business, the public sector and other higher education institutions. We offer an equal and inclusive workplace and we welcome applicants with diverse backgrounds. For more information, visit www.ju.se
+
+
+
+About the job
+We are seeking a high-calibre Senior Machine Learning Engineer to join a leading consulting practice. This role is focused on moving beyond AI experimentation to delivering production-ready, scalable architectures that provide genuine ROI for Tier 1 global clients.
+The ideal candidate will combine technical mastery with the ability to manage high-level stakeholders and navigate complex business strategies.
+
+
+Key Responsibilities
+AI Transformation: Deliver complex AI transformations for global clients, ensuring all technical solutions align with overarching business strategies and financial objectives.
+Technical Leadership: Direct the development of sophisticated deep learning architectures, focusing on model optimisation and error reduction for real-time applications.
+Infrastructure & Deployment: Architect and deploy machine learning models as microservices within AWS and Azure environments.
+Pipeline Automation: Implement and manage automated ETL pipelines to ensure seamless data flow and model reliability.
+Mentorship & Diversity: Act as a technical mentor for junior engineers and contribute to internal diversity initiatives to support the growth of women in STEM.
+
+
+Requirements
+PhD or MSc in Machine Learning or similar
+Proven track record within a Big 4 or top-tier consulting environment.
+Expertise in AWS, Azure, and Microservices architecture.
+Deep understanding of deep learning architectures and real-time model deployment.
+Strong stakeholder management skills with the ability to communicate technical concepts to non-technical business leaders.
+
+
+
+About the job
+Transport is at the core of modern society. Imagine using your expertise to shape sustainable transport and infrastructure solutions for the future. If you seek to make a difference on a global scale, working with next-gen technologies and the sharpest collaborative teams, then we could be a perfect match.
+
+Your future team 
+
+You will join the Data Science team composed of 40+ Data scientists and Machine Learning Engineers. You will work in an international environment, collaborating with colleagues across disciplines to deliver end-to-end data and AI products used globally.
+
+You will report to a Chapter Lead Sweden.
+
+The Machine Learning Engineer position will be located in Gothenburg and we are looking for several profiles in both Sweden and France. All positions are permanent contract in both locations.
+
+What You Will Do
+
+At Volvo Group Digital Technology & Operations (DTO), you will contribute to the transformation of our company, the transport industry and society at large.
+
+In this role, you will lead the engineering of production-grade machine learning solutions, from understanding real business needs to industrializing, operating, and continuously improving ML and AI products at scale.
+
+You will design, build, deploy, and operate ML and AI products with strong engineering practices, including CI/CD, monitoring, and robust model and feature management.
+
+You will help ensure long-term performance by monitoring drift and partnering with the business to decide when and how to improve pipelines.
+
+As a tech lead you will take leadership and responsibility of an AI product working with a team of Data Scientists, Machine Learning Engineers, and other data professionals.
+
+Who are you? 
+
+Do you dream big? We do too, and we are excited to grow together. In this role, you will bring:
+
+Tech
+
+Deep understanding of statistics, probability and machine learning – with a relevant academic degree in a quantitative field, such as mathematics, statistics, engineering, or physics. 
+Proven experience managing the full lifecycle of AI and ML software, including, among others, CI/CD, architecture, orchestration, quality assurance, and monitoring. 
+Ability to manage and industrialize applications based on advanced deep learning techniques and foundational models. 
+Extensive experience of programming in relevant languages and software management (Git). 
+Hands-on experience with cloud engineering including infrastructure, data and compute - designing and operating scalable, secure cloud environments for AI products. Experience with microservices architecture and API development is a merit. 
+Experience of relevant tools (non-exhaustive): 
+CI/CD e.g. Azure Pipelines, Github Actions 
+Containerization & orchestration e.g. Docker, Podman, Terraform 
+
+Product Management
+
+Previous experience of managing and owning AI products along with industrialization and commercialization in regulated environments. Domain experience of vehicle data, diagnostics, telematics, manufacturing, or warranty analytics would be meriting. 
+Technical leadership experience, guiding cross-functional teams to design, build, and deliver AI products 
+
+Communication And Stakeholder Management
+
+Clear communication skills in English and preferably also in the local language, and the ability to collaborate across cultures and time zones. 
+
+What’s in it for you? 
+
+We offer a solid package of compensation and benefits, plus you will enjoy:
+
+A role where you can create measurable impact through Data and AI, including contributions to sustainability goals 
+A collaborative, international community with 900+ data colleagues across seven countries 
+Strong opportunities to grow through global, cross-functional work and end-to-end product ownership 
+A culture that values openness, diversity in expertise and perspective, and co-creation 
+
+
+
+
+About the job
+More About The Role
+
+Deep Learning Engineers form the core of our team at Audatic. If you are excited to develop novel deep learning algorithms for audio processing, we have a fantastic job opportunity for you!
+
+Your responsibilities will include:
+
+Training state-of-the-art deep learning models that provide optimal quality and efficiency on our embedded device platforms.
+Experimenting with novel approaches such as new types of neural network architectures, loss functions, datasets, and evaluation metrics.
+Staying up to date with the latest innovations in deep learning research and identify new ideas for our project work and research initiatives.
+Developing and conducting automated hyper-parameter optimizations on our dedicated GPU cluster and custom deep learning software stack.
+Taking end-to-end ownership of deep learning projects from idea to product deliverable and provide guidance in technical discussions and code reviews.
+Contributing to learning efforts in the team like our regular journal club, brainstorming sessions, and co-learning through online courses.
+
+
+More About You
+
+You have:
+
+Bachelor’s or master’s degree in a technical field and at least 5 years of relevant experience or a Ph.D. in the field and at least 2 years of relevant experience
+Strong proficiency in Python with a demonstrated ability to write robust, clean and maintainable code
+Proven track record of publications or solving real-world problems with deep learning
+Dependable communication skills with full professional proficiency in English
+Experience with digital signal processing or audio processing
+
+
+More About What We Offer
+
+At Audatic, you’ll be part of a diverse, international, and passionate team that values collaboration and innovation. We provide an environment that allows you to balance professional growth with personal well-being.
+
+Competitive compensation package
+30 days of paid vacation
+Conference visits and the opportunity to publish relevant discoveries
+Free daily meals, drinks, and snacks at our green and modern office in the heart of Berlin
+Regular team events and a yearly retreat
+Company-sponsored public transport ticket (Deutschlandticket)
+Hybrid work model (at least 60% on-site)
+
+
+
+About the job
+Do you want to design and train deep neural networks from scratch? Are you excited about building frameworks for end-to-end learning that make self-driving cars safer? Are you looking for a place to collaborate with experts in your field, in a highly innovative company where you can enjoy genuine work life balance? Do you want to work with the latest technologies like transformers, in a warm inclusive culture - and help save millions of lives in the process? Apply today - no CV needed, all we need is your name, email and phone number! We'll cover the rest later.
+
+Insights from the team
+
+At Zenseact, we design and train spatio-temporal neural networks for end-to-end driving — systems that already run in our cars today. Our models are deployed on a single compute platform, processing multi-modal sensor data in real time and making safety-critical decisions on the road. We are a team of engineers and researchers working on the next generation of deep learning for autonomous driving. We work across the full stack: from tailored data pipelines and large-scale training to architecture design, validation and production integration. We train networks from the ground up, using tailored datasets and custom architectures. Collaboration and curiosity drive us forward.
+
+Solving these complex problems is a team effort — researchers and engineers learning from each other, sharing knowledge openly, and growing through hands-on challenges in production systems. Our mission is to create models that understand complex environments and make safe decisions in real time.
+
+The next major release — including the upcoming EX60 in summer 2026 — will further evolve our AI stack in real-world cars. Here, you combine cutting-edge AI with a culture that values collaboration, flexibility and balance — making space for life outside of work while building technology that truly makes a difference on the road.
+
+Your mission and day-to-day tasks
+
+In this role, you will focus on end-to-end learning approaches for autonomous driving. You’ll design spatio-temporal neural networks, train them on large-scale data, and integrate them into production systems. You’ll collaborate closely with your peers – experts in perception, planning, and software engineering, to share ideas and deliver solutions that matter. Together you’re solving the hardest problems in autonomous driving, training AI to predict the unpredictable.
+
+Develop and optimize deep learning models for end-to-end driving
+Build scalable pipelines for data processing and model training
+Experiment with architectures such as transformers and recurrent networks
+Collaborate across teams to deploy models into real-world scenarios
+
+
+What’s In It For You
+
+Work at the forefront of deep tech in one of the biggest and most interesting, challenging and dynamic AI/ML-companies in Northern Europe.
+Collaborate and team-work with highly skilled, innovative, creative and smart people.
+Work with people from all over the world, close to what science just came up with – or innovate it yourself.
+Enjoy a flexible work approach and a genuinely good work/life balance.
+
+
+Qualifications & Experience
+
+We’re looking for someone who combines technical depth with a sense of responsibility for the bigger picture. You should be analytical, a problem solver, and an active listener who values teamwork and humility.
+
+Essential Experience
+
+Deep knowledge of spatio-temporal neural networks
+Strong background in deep learning, software development, and data engineering
+Proficiency in Python and frameworks like TensorFlow or PyTorch
+Solid understanding of statistics and geometry
+
+
+Meriting Experience
+
+Transformers, RNNs, multi-head attention
+Perception systems (computer vision, lidar, radar)
+Tracking and sensor fusion
+Experience with imitation learning or behavior cloning
+
+
+This role may have access to sensitive information, trade secrets, and confidential data. As part of the recruitment process, the selected candidate might undergo a background check.
+
+
+
+About the job
+At Audatic, we build systems to render speech from any sound scenario clear and free of noise using state-of-the-art deep learning technology. Our mission is to empower millions of people with hearing loss to enjoy interactions in demanding social settings like bars or restaurants.
+
+
+
+As a part of the Sonova Group, our team developed the speech enhancement neural network for the Phonak Infinio Sphere - the world’s first hearing aid to run a deep neural network (DNN) for real-time speech enhancement on a custom-built, low-power, embedded neural accelerator. Since then, numerous clinical studies and extensive market feedback have confirmed the significant, life-changing benefits of this breakthrough technology.
+
+
+
+As a small, supportive team within a global leader, we pair startup agility with Sonova’s scale, audiological expertise, and world-class resources. Everyone here has the chance to shape how we work, contribute their ideas and have a direct impact on the products we deliver - creating technology that can transform lives. 
+
+
+
+Please note that the role outlined below is an on-site opportunity with a hybrid setup requiring at least 60% office attendance. Fully remote work is not possible. You should ideally be located in Berlin or close enough for an easy commute, or be open to relocating.
+
+
+
+About the role
+
+ 
+
+Deep Learning Engineers form the core of our team at Audatic. If you are excited to develop novel algorithms for customizable sound environments, we have a fantastic job opportunity for you!
+
+ 
+
+Your responsibilities will include:
+
+
+
+Training state-of-the-art deep learning models that provide optimal quality and efficiency on our embedded device platforms.
+Experimenting with novel approaches such as new types of neural network architectures, loss functions, datasets, and evaluation metrics.
+Staying up to date with the latest innovations in deep learning research and identify new ideas for our project work and research initiatives.
+Developing and conducting automated hyper-parameter optimizations on our dedicated GPU cluster and custom deep learning software stack.
+Taking end-to-end ownership of deep learning projects from idea to product deliverable and provide guidance in technical discussions and code reviews.
+Contributing to learning efforts in the team like our regular journal club, brainstorming sessions, and co-learning through online courses.
+ 
+
+About you
+
+ 
+
+Bachelor’s or Master’s degree in a technical field and at least 5 years of relevant experience or a Ph.D. in the field and at least 2 years of relevant experience
+Strong proficiency in Python with a demonstrated ability to write robust, clean and maintainable code
+Proven track record of publications or solving real-world problems with deep learning
+Dependable communication skills with full professional proficiency in English
+Experience with digital signal processing or audio processing
+ 
+
+What we offer
+
+
+
+Competitive compensation package
+30 days of paid vacation
+Conference visits and the opportunity to publish relevant discoveries
+Free daily meals, drinks, and snacks at our green and modern office in the heart of Berlin
+Regular team events and a yearly retreat
+Company-sponsored public transport ticket (Deutschlandticket)
+Hybrid work model (at least 60% on-site)
+
+
+At Audatic, you’ll be part of a diverse, international, and passionate team that values collaboration and innovation. We provide an environment that allows you to balance professional growth with personal well-being.
+
+ 
+
+We look forward to your application!
+
+
+
+Audatic is an equal opportunity employer. We team up. We grow talent. We collaborate with people of diverse backgrounds to win with the best team in the market place. We guarantee every person equal treatment in regard to employment and opportunity for employment, regardless of a candidate’s ethnic or national origin, religion, sexual orientation or marital status, gender, genetic identity, age, disability or any other legally protected status.
+
+
+About the job
+What We’re Building Towards
+
+At Omegga, we're on a mission to reinvent how AI and spectroscopy can drive positive change for animals, people and the planet. We started with a clear objective: eliminate chick culling on a global scale through early, non-invasive in-ovo sex detection. This outdated practice still impacts billions of lives, and we're here to change that. We're not building for the niche, we're building for the global standard.
+
+Today, our systems are already in use, and the focus is on scaling performance, robustness, and deployment across an international customer base. For us, scaling means more than growth. It means changing an industry for the better.
+
+We are looking for people who take ownership, think in systems, and want to help turn a working product into the industry benchmark. If that sounds like you, we'd love to hear from you.
+
+Your Mission: What You'll Do
+
+Advance our deep learning models through research iteration: develop and test architectural improvements, training objectives, and optimization techniques. You will own the loop from idea → experiment → conclusion → next iteration. 
+Build rigorous evaluation and benchmarks: define evaluation sets, establish clear metrics (precision, recall, accuracy, calibration), and create repeatable benchmark runs so improvements are measurable and comparable over time. 
+Own monitoring of model quality: set up monitoring for model performance and data shifts, define alerting signals, and build lightweight reporting that makes regressions visible early. 
+Partner cross-functionally to turn findings into impact: work with data/engineering teams to improve datasets and labeling strategies, and with product/ops stakeholders to align on what “good” looks like in practice. 
+
+Your Profile: Qualifications & Requirements
+
+MSc in Computer Science or a related field with 4+ years of applied deep learning experience, or a PhD — paired with a proven track record of taking research from idea to working system. 
+Strong understanding of modern neural architectures, with demonstrated depth in transformer architectures and practical experience improving and adapting them (e.g., attention variants, efficiency improvements, robustness, training stability). 
+Strong Python deep learning stack experience (e.g. PyTorch, Tensorflow), including training pipelines, experimentation discipline, and reproducibility. 
+Solid experience with experiment tracking and model evaluation tooling (e.g. Weights & Biases or similar), and a strong bias for measurement-driven progress. 
+Fluency in English, German is a plus
+
+Nice to have
+
+Experience with domain adaptation and evaluation in imbalanced settings (rare events, high cost of misses/false alarms). 
+Familiarity with deployment-adjacent concerns: model packaging, performance constraints, and continuous evaluation in changing real-world conditions. 
+Experience working with sensor/time-series or industrial data, where edge cases and dataset shifts are the norm. 
+Experience with agentic AI development workflows to speed up experimentation (analysis, ablations, test scaffolding) while maintaining careful review and scientific rigor. 
+
+What You’ll Get
+
+Mission & Technical Challenge: At Omegga, you work on problems that are both technically demanding and globally relevant. We build deep-tech solutions with real-world impact, pushing the boundaries of what's currently possible.
+
+Relocation Support: Moving to Munich? We help you find an apartment in the Werksviertel within walking distance of the office. We connect you with the right contacts and take the stress out of apartment hunting.
+
+Work Environment: Located in Munich's Werksviertel, we combine a focused, high-performance culture with flexibility. Up to 50% remote work, depending on role and execution needs.
+
+Ownership: VSOPs (Virtual Stock Options) so you share in the value you help create.
+
+Time Off: 28 vacation days per year, plus December 24th and 31st off.
+
+
+
+About the job
+Who We Are
+
+Helsing is a defence AI company. Our mission is to protect our democracies. We aim to achieve technological leadership, so that open societies can continue to make sovereign decisions and control their ethical standards.
+
+As democracies, we believe we have a special responsibility to be thoughtful about the development and deployment of powerful technologies like AI. We take this responsibility seriously.
+
+We are an ambitious and committed team of engineers, AI specialists and customer-facing programme managers. We are looking for mission-driven people to join our European teams – and apply their skills to solve the most complex and impactful problems. We embrace an open and transparent culture that welcomes healthy debates on the use of technology in defence, its benefits, and its ethical implications.
+
+The role
+
+At Helsing, we are pioneering the future of autonomous decision-making for defence. Our work spans the full AI landscape, including high-volume data processing, RL agent training, and large-scale foundation models. As a member of a cross-functional team, you will architect and implement the tools and platforms that enable these breakthroughs. Your focus will be on abstracting complex distributed systems to maximise training throughput and developer velocity. We are looking for engineers who can navigate the convergence of machine learning and systems engineering to build robust, scalable platforms.
+
+What you will do:
+
+Extend our highly integrated deep learning frameworks (built on top of PyTorch), making them efficient and easy to use for a wide range of use cases. 
+Scale our current infrastructure and tooling stack to support faster and larger distributed training. 
+Design data strategy to support large scale datasets and efficient storage, ensuring GPUs stay warm. 
+
+You should apply if you:
+
+Hold an MSc or PhD in Computer Science or STEM field, with a focus on Machine Learning and Deep Learning. 
+Have strong software engineering skills in Python and fluency with modern DL frameworks (PyTorch/JAX/TensorFlow). You don’t just import libraries; you are comfortable writing custom layers, loss functions, and distributed training loops. 
+Are a clear communicator who can build from complex theoretical concepts and contribute to the company's internal engineering culture. 
+Have a "first-principles" mindset: you enjoy reading the latest AI optimisation blog posts and integrating them into codebases rapidly. 
+You have debugged production ML pipelines and can tell a good war story about finding a subtle numerical or performance issue. 
+
+Note: We operate at an intersection where women, as well as other minority groups, are systematically under-represented. We encourage you to apply even if you don’t meet all the listed qualifications; ability and impact cannot be summarised in a few bullet points.
+
+Nice to have
+
+You have hands-on experience training models on large-scale GPU clusters, implementing advanced parallelism strategies, and understanding the underlying cross-node communication patterns (NCCL, MPI). 
+You have worked with large-scale datasets made of different modalities. Understanding the tradeoffs in locality, encoding, formats, and streaming strategies. 
+You are proficient with workload orchestrators like Slurm, Kubernetes, or Ray, having used them to schedule and manage complex, concurrent training jobs at scale. 
+You understand GPU architecture at a low level: memory hierarchies, warp execution, and what makes a GPU suited for training versus inference workloads. 
+
+Join Helsing and work with world-leading experts in their fields
+
+Helsing’s work is important. You’ll be directly contributing to the protection of democratic countries while balancing both ethical and geopolitical concerns. 
+The work is unique. We operate in a domain that has highly unusual technical requirements and constraints, and where robustness, safety, and ethical considerations are vital. You will face unique Engineering and AI challenges that make a meaningful impact in the world. 
+Our work frequently takes us right up to the state of the art in technical innovation, be it reinforcement learning, distributed systems, generative AI, or deployment infrastructure. The defence industry is entering the most exciting phase of the technological development curve. Advances in our field of world are not incremental: Helsing is part of, and often leading, historic leaps forward. 
+In our domain, success is a matter of order-of-magnitude improvements and novel capabilities. This means we take bets, aim high, and focus on big opportunities. Despite being a relatively young company, Helsing has already been selected for multiple significant government contracts. 
+We actively encourage healthy, proactive, and diverse debate internally about what we do and how we choose to do it. Teams and individual engineers are trusted (and encouraged) to practise responsible autonomy and critical thinking, and to focus on outcomes, not conformity. At Helsing you will have a say in how we (and you!) work, the opportunity to engage on what does and doesn’t work, and to take ownership of aspects of our culture that you care deeply about. 
+
+What We Offer
+
+Competitive salary and stock options (ESOP)
+Relocation support: up to €2,500 and 4 weeks temporary accommodation
+Learning: €500/£450 yearly allowance
+Health & wellness: gym membership and mental health support (Nilo.health)
+Social: regular company events and monthly social allowances
+Enhanced parental leave: 22 weeks fully paid for primary caregivers & 6 weeks for secondary caregivers
+Family support: 5 days of paid family emergency leave, 100% remote work option during pregnancy and phased return to work
+A hands-on onboarding program (affectionately labelled “AI-duction”), in which you will be familiarising yourself with our tools and ML pipelines used across the company. This is your opportunity to learn our tech stack, explore the company, and learn how we get things done - all whilst working with other AI and engineering teams from day one 
+
+
+About the job
+Innovation Is Imagining What No One Else Can.
+
+At the BMW Group, everything begins with passion. It transforms a profession into a vocation. It drives us to continually reinvent mobility and bring innovative ideas to the roads. Enthusiasm for collaborative projects turns a team into a strong unit where every opinion is valued. It is only when expertise, highly professional processes, and enjoyment of work come together that we can shape the future collectively.
+
+We build and operate the ML infrastructure that takes perception and vision models from experiment to production - across a data mesh of domain-owned datasets, through large-scale distributed training on Qualcomm Cloud AI 100 and NVIDIA GPU clusters, all the way to optimized, deployment-ready artefacts for resource-constrained hardware in the vehicle.
+
+What awaits you?
+
+You build and maintain end-to-end ML pipelines using workflow orchestration tools: from data ingestion to distributed training, evaluation, model compilation, and deployment-ready artefacts.
+Furthermore, you engineer petabyte-scale data pipelines that consume domain datasets, transforming raw MDF4 (.mf4) and MCAP log files into training-ready formats.
+You build tooling for efficient parallel readers, signal extraction, synchronisation of multi-sensor streams, and integration with dataset management platforms for visual QA and curation.
+Also, you manage experiment tracking, hyperparameter tuning and model registry, enforcing reproducibility, lineage, and approval gates from experiment to production.
+You develop and maintain model compilation and optimisation pipelines targeting in-vehicle Qualcomm Snapdragon Ride chips and/or NVIDIA automotive SoCs.
+On top, you operate observability stacks, providing dashboards, data-drift alerts, pipeline SLOs, and log aggregation.
+
+
+What should you bring along?
+
+University degree in Computer Science, Engineering, or a related field.
+3–5 years of hands-on ML infrastructure or MLOps experience.
+Strong Python skills; experience with hermetic build systems (e.g., Bazel) is a plus.
+Production Kubernetes experience, including deploying and debugging workloads, writing Helm charts, and managing accelerator node pools.
+Working knowledge of ML pipeline orchestration, experiment tracking, and hyperparameter optimization.
+Hands-on experience with infrastructure-as-code for AWS (e.g., Terraform) and automotive measurement data, such as MDF4 or MCAP.
+Comfortable with relational databases (e.g., PostgreSQL) for metadata stores and experience with dataset management tools, functional-safety awareness (ISO 26262), or AUTOSAR Adaptive.
+
+
+Are you excited to shape the future of automotive AI infrastructure? Apply now!
+
+Find out more about Artificial Intelligence at the BMW Group here.
+
+Note: Please apply exclusively online via our career portal. Applications through other channels (especially email) cannot be considered.
+
+What do we offer?
+
+Challenging projects with which we shape the mobility of tomorrow together.
+Wide range of personal and professional development opportunities.
+Attractive, fair and performance-related remuneration.
+High level of job security.
+Annual special payments such as vacation pay, Christmas bonus, and profit sharing.
+Flexible working hours including six weeks annual leave and overtime compensation.
+Discounted BMW & MINI conditions.
+Many other benefits at bmw.jobs/benefits
+
+
+Earliest starting date: from now on
+
+Type of employment: unlimited
+
+Working hours: full-time
+
+If you apply, the next stages of the recruiting process include an online test and then technical interviews with the hiring manager (either virtual or in person).
+
+You can find helpful tips on your application and the application process here.
+
+At the BMW Group, we place great importance on equal treatment and equal opportunities. Our recruiting decisions are based on the personality, experience, and skills of the applicants. Learn more here.
+
+MLOps Engineer - Implementation (f/m/x)
+
+
+About the job
+ABOUT TALON.ONE:
+
+ 
+
+Talon.One is the most powerful incentives engine that unifies loyalty, promotions and gamification into one holistic platform. Backed by enterprise-grade security and scalability, Talon.One empowers companies to build personalized, profitable promotions and loyalty programs using any data.
+
+Today, over 250 of the world’s most-loved brands including Adidas, Sephora and Carlsberg work with Talon.One to drive deeper engagement and lasting loyalty with their customers.
+
+ 
+
+ 
+ABOUT THE TEAM:
+
+We're a passionate cross-functional team of engineers, data scientists, product manager, and an engineering manager, dedicated to all things data. You'll be at the centre of our expanding Intelligence Tribe. We're enthusiastic about exploring new tools and technologies, and we thrive on brainstorming to solve challenges and apply best practices.
+
+ 
+
+ABOUT THE ROLE:
+
+We are seeking a Senior MLOps Engineer to join our growing Intelligence Platform team. In this role, you will be responsible for designing, developing, and maintaining robust MLOps infrastructure and workflows that support the deployment, monitoring, and scalability of our machine learning models. You’ll work closely with data scientists, engineers, and Infrastructure team to streamline the machine learning lifecycle and bring cutting-edge solutions into production.
+
+
+ONCE YOU ARE HERE, YOU WILL:
+
+Build and maintain MLOps pipelines to automate data preparation, model training, evaluation, deployment, and monitoring of ML models and data pipelines.
+Design scalable infrastructure using our cloud platform and tools like Kubernetes, Docker, and Terraform.
+Implement CI/CD for ML models, ensuring reproducibility, reliability, and version control.
+Monitor model performance and data drift in production, and implement automated retraining workflows as needed.
+Collaborate with data scientists and engineers to operationalize machine learning models in a secure, efficient, and scalable manner.
+Maintain model registries, metadata tracking, and experiment management tools.
+Advocate for and help implement best practices in MLOps across the organization.
+Ensure compliance with security, governance, and ethical AI guidelines.
+ 
+
+WHAT WE EXPECT YOU TO BRING TO THE TABLE:
+
+6+ years of experience in software engineering or DevOps, with at least 3+ years in MLOps or ML infrastructure roles.
+Experience deploying and managing machine learning systems at scale, preferably in high-availability, real-time environments with low latency and high throughput.
+Experience with building or maintaining scalable ML infrastructure (e.g., CI/CD for models, auto-scaling, load balancing, blue-green deployment, canary releases, shadow testing, etc.).
+Strong programming skills in Python and familiarity with ML frameworks (e.g., PyTorch, TensorFlow, Scikit-learn).
+Proficiency with Google Cloud Platform and infrastructure-as-code tools like Terraform.
+Hands-on experience with tools like Vertex AI, MLflow, Kubeflow, Airflow, or SageMaker.
+Experience with containerization and orchestration technologies (Docker, Kubernetes).
+Experience implementing monitoring and alerting systems for ML pipelines and APIs.
+ 
+
+WHAT'S IN IT FOR YOU:
+
+A Research and Development Department of 90+ of engineers, product managers and product designers in Berlin
+Leaders with 8+ years of experience building our promotions engine
+€1,000 annual learning budget, full LinkedIn Learning access, and free German language courses to boost your skills
+30 days of annual leave, plus extra paid days for your birthday and moving day
+Home office setup budget, a monthly home office allowance
+Freedom to work from abroad for up to 90 days worldwide!
+Mental health support with nilo.health and a discounted Urban Sports Club membership
+20% company subsidy on your pension contributions
+Discounted BVG public transport ticket and bring along your furry friend to our dog-friendly Berlin office!
+Lease your ideal bike through BusinessBike
+
+
+About the job
+Company Description
+
+About Redcare Pharmacy:
+
+As Europe’s No.1 e-pharmacy Redcare Pharmacy is powered by passionate teams and cutting-edge innovation. We strive to create a healthy collaborative work environment where every employee feels valued and inspired to contribute to our vision “Until every human has their health”. If you’re seeking a career that offers purpose and aligns with your values join us and start your #Redcareer today.
+
+About The Role
+
+Ready to take machine learning to the next level? As an MLOps Engineer, you’ll play a vital role in shaping how our teams bring ML & AI solutions into production. You’ll work directly with cross-functional product teams, enabling stable, scalable, and secure deployment of intelligent systems. You’ll contribute to building a great developer experience for ML & AI teams and foster a culture of engineering excellence, automation, and best practices.
+
+About The Tech Stack
+
+Python, MLflow, Databricks, dbt, SQL, Spark, GitHub Actions, Azure DevOps, Azure, Kubernetes, OCI, Bash, SAST, DAST.
+
+Job Description
+
+About your tasks:
+
+Build and operate production-ready ML & AI applications as part of cross-functional product teams.
+Own the application lifecycle – from architecture decisions to testing, deployment, and monitoring.
+Automate retraining and redeployment to ensure models stay relevant to changing data.
+Foster a DevOps mindset that prioritizes reliability, operability, and security.
+Enhance developer experience by contributing to shared frameworks, libraries, and standards.
+
+Qualifications
+
+About you:
+
+Professional experience in MLOps or DevOps, ideally with ML & AI applications in production.
+Strong software engineering skills, especially in Python, with a solid grasp of software architecture, clean code, and testing principles.
+Practical experience with CI/CD systems (e.g. GitHub Actions, Azure DevOps) and ML workflow tools (e.g. MLflow, Airflow, Kubeflow).
+Hands-on expertise with cloud platforms (Azure or GCP), containerization, and ML platforms like Databricks.
+
+Additional Information
+
+About your benefits:
+
+Benefits
+
+In order to provide you with the best possible support for your individual needs - whether it‘s living a healthy life, having enough time for your family, or developing your skills - we offer a wide range of different, site-specific benefits:
+
+Welcome days: We want you to feel at home with us from the very first day. Therefore, we welcome you with our comprehensive onboarding program.
+Mental Health: Get quick and professional help from psychologists of nilo if you feel overwhelmed in private or professional life. Anonymous and free of charge.
+Work from Home: If your job does not require you to be present in the office, we can arrange the place you work from individually - even for up to 20 days a year anywhere in the EU.
+Personal development: Grow! We support and encourage your individual development through various in- and external trainings.
+Employee discount: You get a 10 % employee discount on all over the counter, beauty and personal care products in our online store & 20 % discount on nu3.
+
+
+About the job
+At JetBrains, code is our passion. Ever since we started, back in 2000, we’ve been striving to make the strongest, most effective developer tools on earth. By automating routine checks and corrections, our tools speed up production, freeing developers to grow, discover, and create.
+
+Today, AI-powered assistance and agents are becoming a core part of how developers work in our IDEs. The ML Workflows Engineering team is dedicated to removing infrastructure challenges, streamlining machine learning operations (MLOps), and enabling teams to focus on the innovative work that matters most – building impactful ML models and intelligent agents. As part of the team, you'll play a key role in designing tools, automation, and pipelines that make machine learning development seamless and intuitive.
+
+By integrating cutting-edge MLOps practices and engineering excellence, we aim to maximize productivity and remove the complexity of ML infrastructure so that our teams can push the boundaries of what’s possible in AI.
+
+As Part Of Our Team, You Will
+
+Build tools, automation, and workflows to simplify infrastructure-heavy tasks, empowering AI teams to focus on experimentation and solving core challenges.
+Develop robust monitoring, logging, and tracing systems to ensure the performance and reproducibility of ML workflows in production.
+Design, implement, and maintain end-to-end machine learning pipelines to enable the seamless development, training, and deployment of ML models and intelligent agents.
+Work with large-scale distributed systems, including GPU clusters, to support training, fine-tuning, and evaluation of ML models.
+Collaborate with product and development teams to transform high-level goals into concrete, scalable, and maintainable systems.
+Optimize workflows for reproducibility, scalability, and cost-efficiency while keeping ML teams productive and focused on innovation.
+
+We’ll be happy to have you on our team if you have:
+
+Hands-on experience with modern MLOps tooling, including Kubernetes, Cloud providers (GCP and AWS), and ML orchestration frameworks.
+A solid understanding of the ML lifecycle from idea to the customer-facing application.
+The ability to own projects end to end, starting from a high-level problem or product pain point and overseeing it through the design, experimentation, implementation, and iteration phases.
+A customer-centric mindset – you care about how ML engineers are actually working and can translate their needs into actionable, scalable, and maintainable architectural decisions.
+Experience with modern CI/CD systems, like GitHub Actions or JetBrains TeamCity.
+At least three years of Python experience writing clean, maintainable code in modern ML codebases.
+
+Our Ideal Candidate Would Have Experience With
+
+ML orchestrators and workflow tools such as ZenML, Dagster, and Airflow.
+Developing infrastructure components and services using cluster solutions like Kubernetes.
+The development of Python-based backend services.
+Creating and maintaining ML pipelines, including legacy ones.
+Experiment tracking and observability using tools like Weights & Biases, MLflow, Langfuse, or similar.
+
+We’d be especially thrilled if you have experience with:
+
+LLM inference frameworks such as vLLM, DeepSpeed, and TensorRT.
+Writing and maintaining Python libraries used by internal (or external) ML engineers.
+A strong theoretical background in NLP and transformer-based approaches.
+Writing code in Java and/or Kotlin.
+
+We are an equal opportunity employer
+
+We know great ideas can come from anyone, anywhere. That’s why we do our best to create an open and inclusive workplace – one that welcomes everyone regardless of their background, identity, religion, age, accessibility needs, or orientation.

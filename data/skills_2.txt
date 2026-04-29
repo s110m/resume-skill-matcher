@@ -1,0 +1,83 @@
+python
+c++
+java
+sql
+matlab
+bash
+
+machine learning
+deep learning
+neural networks
+classification
+regression
+reinforcement learning
+
+pytorch
+tensorflow
+scikit learn
+jax
+keras
+
+natural language processing
+computer vision
+signal processing
+audio processing
+time series analysis
+semantic search
+
+transformers
+cnn
+rnn
+attention mechanism
+spatio temporal models
+foundation models
+
+mlops
+ci cd
+model deployment
+model monitoring
+pipeline automation
+data pipelines
+etl
+microservices
+api development
+distributed systems
+
+aws
+azure
+gcp
+docker
+kubernetes
+terraform
+mlflow
+airflow
+kubeflow
+databricks
+spark
+
+pandas
+numpy
+opencv
+data analysis
+data preprocessing
+feature engineering
+statistics
+
+git
+software development
+clean code
+testing
+debugging
+system design
+
+statistical learning
+optimization
+mathematical modeling
+research methods
+scientific writing
+
+communication
+teamwork
+problem solving
+leadership
+collaboration

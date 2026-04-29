@@ -1,0 +1,247 @@
+We are looking for a machine learning engineer with experience in Python, PyTorch, deep learning, and computer vision.
+The candidate should have strong knowledge of neural networks, data preprocessing, model training, and evaluation.
+Experience with Docker, Linux, Git, and deployment of machine learning models is important.
+We need a data scientist skilled in SQL, pandas, numpy, statistics, classification, and regression.
+The role requires experience in natural language processing, transformers, text classification, and semantic search.
+Computer vision experience with OpenCV, image classification, object detection, and deep neural networks is preferred.
+
+
+[JOB_1]
+Title: PhD Student - Statistical Learning
+Domain: Machine Learning, Optimization, Signal Processing
+
+Skills:
+statistical learning
+optimization
+machine learning
+deep learning
+signal processing
+python programming
+mathematical modeling
+
+Requirements:
+masters degree in computer science, electrical engineering, applied mathematics or related field
+strong mathematical background
+good communication skills in english
+research interest in data-driven modeling
+
+Tasks:
+develop robust statistical learning methods
+analyze large-scale signals and systems
+apply machine learning in medicine and cardiology
+
+
+[JOB_2]
+Title: Simulation Model Engineer
+Domain: Power Systems, Control Theory
+
+Skills:
+power systems simulation
+control theory
+dynamic modeling
+pscad
+psse
+powerfactory
+python
+matlab
+c++
+modelica
+
+Requirements:
+degree in electrical engineering
+5+ years experience in simulation or control systems
+programming skills
+communication skills
+
+Tasks:
+develop simulation models
+design control and protection systems
+technical documentation
+collaborate with teams
+
+
+[JOB_3]
+Title: Lecturer - Data Science and Machine Learning
+Domain: Data Science, Teaching
+
+Skills:
+machine learning
+data science
+python
+teaching
+supervision
+data analysis
+
+Requirements:
+masters or phd in relevant field
+teaching ability
+experience in machine learning or data science
+good english communication
+
+Tasks:
+teach courses in machine learning
+supervise students
+develop course materials
+
+
+[JOB_4]
+Title: Senior Machine Learning Engineer
+Domain: Production ML, Cloud
+
+Skills:
+deep learning
+aws
+azure
+microservices
+etl pipelines
+model deployment
+
+Requirements:
+phd or msc
+industry experience
+strong stakeholder communication
+
+Tasks:
+design ml systems
+deploy models
+optimize architectures
+mentor engineers
+
+
+[JOB_5]
+Title: Machine Learning Engineer
+Domain: Industrial AI
+
+Skills:
+machine learning
+statistics
+deep learning
+ci/cd
+docker
+cloud computing
+git
+
+Requirements:
+experience with ml lifecycle
+programming experience
+cloud experience
+
+Tasks:
+build ml pipelines
+deploy models
+monitor performance
+lead ai projects
+
+
+[JOB_6]
+Title: Deep Learning Engineer (Audio)
+Domain: Deep Learning, Signal Processing
+
+Skills:
+deep learning
+python
+neural networks
+audio processing
+hyperparameter optimization
+
+Requirements:
+phd or experience
+strong coding skills
+research experience
+
+Tasks:
+train deep learning models
+design architectures
+optimize models
+
+
+[JOB_7]
+Title: Deep Learning Engineer (Autonomous Driving)
+Domain: Computer Vision, Autonomous Systems
+
+Skills:
+deep learning
+transformers
+rnn
+computer vision
+lidar
+sensor fusion
+python
+
+Requirements:
+strong dl background
+software engineering skills
+statistics knowledge
+
+Tasks:
+design spatio-temporal models
+train models on large data
+deploy in real systems
+
+
+[JOB_8]
+Title: MLOps Engineer
+Domain: ML Infrastructure
+
+Skills:
+mlops
+kubernetes
+docker
+terraform
+mlflow
+ci/cd
+python
+
+Requirements:
+3+ years mlops experience
+cloud experience
+software engineering skills
+
+Tasks:
+build ml pipelines
+deploy models
+monitor systems
+
+
+[JOB_9]
+Title: Senior MLOps Engineer
+Domain: Production ML Systems
+
+Skills:
+kubernetes
+docker
+airflow
+kubeflow
+terraform
+gcp
+python
+
+Requirements:
+6+ years experience
+ml infrastructure expertise
+
+Tasks:
+build scalable ml systems
+automate pipelines
+monitor performance
+
+
+[JOB_10]
+Title: ML Infrastructure Engineer
+Domain: Large-scale ML Systems
+
+Skills:
+distributed systems
+gpu clusters
+ml pipelines
+python
+kubernetes
+
+Requirements:
+ml engineering experience
+strong system design
+
+Tasks:
+build scalable infrastructure
+optimize training systems
+develop tools
